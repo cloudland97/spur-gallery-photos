@@ -1,0 +1,38 @@
+Photos License (applies to photos/, photos/atlas/, featured/)
+================================================================
+
+The photographs in this repository are personal VRChat screenshots taken
+by two people: the repository owner and higana.
+
+Photographs taken by higana are NOT covered by this license. They are the
+photo numbers listed under "higana" in manifest.json, including their
+copies inside photos/atlas/. Copyright belongs to higana. All rights
+reserved.
+
+All other photographs were taken by the repository owner and are licensed
+under:
+
+Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0)
+
+You are free to:
+
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+
+  - Attribution — You must give appropriate credit, provide a link to
+    the license, and indicate if changes were made.
+  - NonCommercial — You may not use the material for commercial purposes.
+
+No additional restrictions — You may not apply legal terms or
+technological measures that legally restrict others from doing
+anything the license permits.
+
+Full legal text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+------------------------------------------------------------------------
+
+Code in this repository (index.html and any other source/script files)
+is licensed separately under the MIT License. See LICENSE-CODE.
